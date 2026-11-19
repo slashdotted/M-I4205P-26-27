@@ -28,9 +28,9 @@ struct Scatola
         return *this;
     }
 
-    Scatola(Scatola &&o) : e{std::move(o.e)}
+    Scatola(Scatola &&o) : e{std::move(o.e)} // "Rubo" l'allocazione di o
     {
-        o.e = nullptr;
+        o.e = nullptr; // "disattivo" il puntatore di o
     }
 
     Scatola &operator=(Scatola &&o)
