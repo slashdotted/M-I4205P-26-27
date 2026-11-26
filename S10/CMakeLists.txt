@@ -1,0 +1,7 @@
+set(CMAKE_CXX_STANDARD 17)
+add_executable(S10overloading overloading.cpp)
+add_executable(S10overriding overriding.cpp)
+add_executable(S10hiding hiding.cpp)
+add_executable(S10hidingusing hidingusing.cpp)
+add_executable(S10final final.cpp)
+add_executable(S10virtualdestructor virtualdestructor.cpp)
