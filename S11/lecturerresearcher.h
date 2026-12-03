@@ -3,7 +3,8 @@
 #include "lecturer.h"
 #include "researcher.h"
 
-class LecturerResearcher : public Lecturer, public Researcher {
+class LecturerResearcher : public Lecturer, public Researcher
+{
 public:
     LecturerResearcher(std::string name, std::string institute, int nr,
                        std::string studies, std::string course,

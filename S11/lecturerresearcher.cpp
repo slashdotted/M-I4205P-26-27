@@ -7,10 +7,12 @@ LecturerResearcher::LecturerResearcher(std::string name,
                                        std::string course,
                                        std::string researcharea,
                                        double researchpercentage)
-    : Lecturer{name,institute,nr,studies,course},
-      Researcher{name,institute,nr,researcharea},
+    : Employee{name, institute, nr},
+      Lecturer{name, institute, nr, studies, course},
+      Researcher{name, institute, nr, researcharea},
       m_researchpercentage{researchpercentage}
-{}
+{
+}
 
 double LecturerResearcher::researchpercentage() const
 {
