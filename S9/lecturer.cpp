@@ -6,8 +6,8 @@ using std::endl;
 using std::string;
 
 Lecturer::Lecturer(string name, string institute, int nr,
-                   string studies, string course) : m_studies{studies},
-                                                    m_course{course}
+                   string studies, string course)
+    : Employee{name, institute, nr}, m_studies{studies}, m_course{course}
 {
     cout << "Costructing Lecturer " << this << endl;
 }
@@ -25,5 +25,5 @@ string Lecturer::course() const
 }
 string Lecturer::classname() const
 {
-    return "Lecturer";
+    return "Lecturer," + Employee::classname();
 }
